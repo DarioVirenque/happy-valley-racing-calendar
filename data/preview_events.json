@@ -232,19 +232,83 @@
     "day": "Wednesday",
     "title": "🏇 Happy Valley — LONGINES International Jockeys' Championship",
     "session": "Night",
-    "status": "TENTATIVE",
-    "time_source": "PROVISIONAL",
-    "start": "19:00",
-    "end": "23:00",
-    "first_race": "To be confirmed by HKJC",
+    "status": "CONFIRMED",
+    "time_source": "OFFICIAL",
+    "start": "18:30",
+    "end": "22:30",
+    "first_race": "18:30",
     "races": "9",
-    "races_source": "FIXTURE",
+    "races_source": "RACE_CARD",
     "special": "LONGINES IJC",
     "provisional_programme": "1x1000m, 4x1200m, 3x1650m, 1x1800m",
-    "race_programme": [],
+    "race_programme": [
+      {
+        "no": 1,
+        "name": "LEIGHTON HANDICAP",
+        "time": "18:30",
+        "distance_m": 1200,
+        "class": "Class 5"
+      },
+      {
+        "no": 2,
+        "name": "MORRISON HILL HANDICAP",
+        "time": "19:00",
+        "distance_m": 1650,
+        "class": "Class 4"
+      },
+      {
+        "no": 3,
+        "name": "SPORTS HANDICAP",
+        "time": "19:30",
+        "distance_m": 1200,
+        "class": "Class 4"
+      },
+      {
+        "no": 4,
+        "name": "LONGINES INTERNATIONAL JOCKEYS' CHAMPIONSHIP (HANDICAP) - 1ST LEG",
+        "time": "20:10",
+        "distance_m": 1000,
+        "class": "Class 4"
+      },
+      {
+        "no": 5,
+        "name": "LONGINES INTERNATIONAL JOCKEYS' CHAMPIONSHIP (HANDICAP) - 2ND LEG",
+        "time": "20:40",
+        "distance_m": 1650,
+        "class": "Class 4"
+      },
+      {
+        "no": 6,
+        "name": "SPORTS HANDICAP",
+        "time": "21:10",
+        "distance_m": 1200,
+        "class": "Class 4"
+      },
+      {
+        "no": 7,
+        "name": "LONGINES INTERNATIONAL JOCKEYS' CHAMPIONSHIP (HANDICAP) - 3RD LEG",
+        "time": "21:40",
+        "distance_m": 1650,
+        "class": "Class 3"
+      },
+      {
+        "no": 8,
+        "name": "LONGINES INTERNATIONAL JOCKEYS' CHAMPIONSHIP (HANDICAP) - 4TH LEG",
+        "time": "22:10",
+        "distance_m": 1200,
+        "class": "Class 3"
+      },
+      {
+        "no": 9,
+        "name": "WONG NAI CHUNG HANDICAP",
+        "time": "22:55",
+        "distance_m": 1800,
+        "class": "Class 2"
+      }
+    ],
     "url": "https://www.hkjc.com/english/racinginfo/racing_cal.asp?d=20261209",
-    "description_standard": "Night race meeting at Happy Valley Racecourse.\nLONGINES IJC.\n\nTime: not yet published by the HKJC — the 19:00–23:00 slot is a placeholder.\nStatus: Provisional — race card not yet published\n\nProvisional programme (9 races): 1x1000m, 4x1200m, 3x1650m, 1x1800m\nSubject to amendment by the HKJC.\n\nRace info:\nhttps://www.hkjc.com/english/racinginfo/racing_cal.asp?d=20261209\n\nFixtures and race times may be amended or cancelled by the HKJC. Please check before attending.",
-    "description_full": "Night race meeting at Happy Valley Racecourse.\nLONGINES IJC.\n\nTime: not yet published by the HKJC — the 19:00–23:00 slot is a placeholder.\nStatus: Provisional — race card not yet published\n\nProvisional programme (9 races): 1x1000m, 4x1200m, 3x1650m, 1x1800m\nSubject to amendment by the HKJC.\n\nRace info:\nhttps://www.hkjc.com/english/racinginfo/racing_cal.asp?d=20261209\n\nFixtures and race times may be amended or cancelled by the HKJC. Please check before attending.\n\nGPS: 22.2706, 114.184\nTime source: PROVISIONAL\nRaces source: FIXTURE\nTrack surface: Turf (Happy Valley is turf-only)\n\nOfficial URLs:\nhttps://www.hkjc.com/english/racinginfo/racing_cal.asp?d=20261209\nhttps://racing.hkjc.com/racing/information/english/Racing/Fixture.aspx?CalMonth=12&CalYear=2026\nhttps://racing.hkjc.com/racing/information/English/Racing/RaceCard.aspx?RaceDate=2026/12/09&Racecourse=HV&RaceNo=1\n\nPrimary sources:\nhttps://res.hkjc.com/racingnews/wp-content/uploads/sites/3/2026/07/fixture_26-27.pdf\nhttps://calendar.google.com/calendar/ical/gturu5cp1tfpdgmlio8tinhlis%40group.calendar.google.com/public/basic.ics\nhttps://racingnews.hkjc.com/english/2026/07/20/racing-fixtures-2026-2027-season/"
+    "description_standard": "Night race meeting at Happy Valley Racecourse.\nLONGINES IJC.\n\nFirst race: 18:30 HKT\nStatus: Confirmed — official race card published\n\nRace card (9 races):\n1. 18:30 - 1200m - Class 5\n2. 19:00 - 1650m - Class 4\n3. 19:30 - 1200m - Class 4\n4. 20:10 - 1000m - Class 4\n5. 20:40 - 1650m - Class 4\n6. 21:10 - 1200m - Class 4\n7. 21:40 - 1650m - Class 3\n8. 22:10 - 1200m - Class 3\n9. 22:55 - 1800m - Class 2\n\nFull card:\nhttps://racing.hkjc.com/racing/information/English/Racing/RaceCard.aspx?RaceDate=2026/12/09&Racecourse=HV&RaceNo=1\n\nFixtures and race times may be amended or cancelled by the HKJC. Please check before attending.",
+    "description_full": "Night race meeting at Happy Valley Racecourse.\nLONGINES IJC.\n\nFirst race: 18:30 HKT\nStatus: Confirmed — official race card published\n\nRace card (9 races):\n1. 18:30 - 1200m - Class 5\n2. 19:00 - 1650m - Class 4\n3. 19:30 - 1200m - Class 4\n4. 20:10 - 1000m - Class 4\n5. 20:40 - 1650m - Class 4\n6. 21:10 - 1200m - Class 4\n7. 21:40 - 1650m - Class 3\n8. 22:10 - 1200m - Class 3\n9. 22:55 - 1800m - Class 2\n\nFull card:\nhttps://racing.hkjc.com/racing/information/English/Racing/RaceCard.aspx?RaceDate=2026/12/09&Racecourse=HV&RaceNo=1\n\nFixtures and race times may be amended or cancelled by the HKJC. Please check before attending.\n\nGPS: 22.2706, 114.184\nTime source: OFFICIAL\nRaces source: RACE_CARD\nTrack surface: Turf (Happy Valley is turf-only)\n\nOfficial URLs:\nhttps://www.hkjc.com/english/racinginfo/racing_cal.asp?d=20261209\nhttps://racing.hkjc.com/racing/information/english/Racing/Fixture.aspx?CalMonth=12&CalYear=2026\nhttps://racing.hkjc.com/racing/information/English/Racing/RaceCard.aspx?RaceDate=2026/12/09&Racecourse=HV&RaceNo=1\n\nPrimary sources:\nhttps://res.hkjc.com/racingnews/wp-content/uploads/sites/3/2026/07/fixture_26-27.pdf\nhttps://calendar.google.com/calendar/ical/gturu5cp1tfpdgmlio8tinhlis%40group.calendar.google.com/public/basic.ics\nhttps://racingnews.hkjc.com/english/2026/07/20/racing-fixtures-2026-2027-season/"
   },
   {
     "date": "2026-12-16",
