@@ -115,23 +115,23 @@
     "date": "2027-02-24"
   },
   "hv-2027-03-03@happy-valley-racing-calendar": {
-    "sequence": 3,
-    "hash": "2f0094ba7286fec8",
+    "sequence": 4,
+    "hash": "42cf1958bd9eb351",
     "date": "2027-03-03"
   },
   "hv-2027-03-17@happy-valley-racing-calendar": {
-    "sequence": 3,
-    "hash": "828c4eabedc6bfd5",
+    "sequence": 4,
+    "hash": "2551104dbd78061a",
     "date": "2027-03-17"
   },
   "hv-2027-03-24@happy-valley-racing-calendar": {
-    "sequence": 3,
-    "hash": "003a7e49dca05907",
+    "sequence": 4,
+    "hash": "44827edd127bac18",
     "date": "2027-03-24"
   },
   "hv-2027-03-31@happy-valley-racing-calendar": {
-    "sequence": 3,
-    "hash": "1a665817c5b8cdce",
+    "sequence": 4,
+    "hash": "7edb43056d8accbf",
     "date": "2027-03-31"
   },
   "hv-2027-04-07@happy-valley-racing-calendar": {
@@ -195,8 +195,8 @@
     "date": "2027-07-14"
   },
   "hv-2026-12-29@happy-valley-racing-calendar": {
-    "sequence": 1,
-    "hash": "f685116f762a0f49",
+    "sequence": 2,
+    "hash": "92c5bc76fec49227",
     "date": "2026-12-29"
   }
 }
